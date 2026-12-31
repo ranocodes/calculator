@@ -1,4 +1,10 @@
-it just a standard calculator, anyone can simply use it or build.i build it using html,css and javasript
+## Calculator App
+
+It just a standard calculator, anyone can simply use it or build. i build it using html,css and javasript
+
+## why i build it
+
+i built it specifically for fun,i enjoyed and learn alot during the process.
 
 ## Screenshoots
 
